@@ -1,0 +1,126 @@
+{
+  "day": "Today",
+  "slots": [
+    { "id": "S1", "label": "10-11", "startHour": 10, "endHour": 11 },
+    { "id": "S2", "label": "11-12", "startHour": 11, "endHour": 12 },
+    { "id": "S3", "label": "12-1", "startHour": 12, "endHour": 13 }
+  ],
+  "sections": [
+    { "id": "SY-A", "name": "SY-A", "size": 40 },
+    { "id": "SY-B", "name": "SY-B", "size": 40 }
+  ],
+  "faculty": [
+    {
+      "id": "F_PATIL",
+      "name": "Patil",
+      "department": "Computer",
+      "subjects": ["DSA"],
+      "freeSlots": []
+    },
+    {
+      "id": "F_JOSHI",
+      "name": "Joshi",
+      "department": "Computer",
+      "subjects": ["Maths", "DSA"],
+      "freeSlots": ["S1", "S2"]
+    },
+    {
+      "id": "F_DESHMUKH",
+      "name": "Deshmukh",
+      "department": "Computer",
+      "subjects": ["DSA", "DBMS"],
+      "freeSlots": ["S2", "S3"]
+    },
+    {
+      "id": "F_KULKARNI",
+      "name": "Kulkarni",
+      "department": "Computer",
+      "subjects": ["DBMS Lab", "DBMS"],
+      "freeSlots": ["S3"]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "R301",
+      "name": "Room 301",
+      "type": "ROOM",
+      "capacity": 60,
+      "freeSlots": []
+    },
+    {
+      "id": "R302",
+      "name": "Room 302",
+      "type": "ROOM",
+      "capacity": 60,
+      "freeSlots": []
+    },
+    {
+      "id": "R303",
+      "name": "Room 303",
+      "type": "ROOM",
+      "capacity": 60,
+      "freeSlots": ["S1", "S2", "S3"]
+    },
+    {
+      "id": "LAB1",
+      "name": "Lab 1",
+      "type": "LAB",
+      "capacity": 45,
+      "freeSlots": ["S3"]
+    },
+    {
+      "id": "LAB2",
+      "name": "Lab 2",
+      "type": "LAB",
+      "capacity": 45,
+      "freeSlots": []
+    }
+  ],
+  "timetable": [
+    {
+      "id": "T1",
+      "slotId": "S1",
+      "sectionId": "SY-A",
+      "subject": "DSA",
+      "facultyId": "F_PATIL",
+      "roomId": "R301",
+      "requiresLab": false,
+      "status": "SCHEDULED",
+      "note": ""
+    },
+    {
+      "id": "T2",
+      "slotId": "S2",
+      "sectionId": "SY-A",
+      "subject": "DBMS Lab",
+      "facultyId": "F_KULKARNI",
+      "roomId": "LAB2",
+      "requiresLab": true,
+      "status": "SCHEDULED",
+      "note": ""
+    },
+    {
+      "id": "T3",
+      "slotId": "S2",
+      "sectionId": "SY-B",
+      "subject": "DSA",
+      "facultyId": "F_PATIL",
+      "roomId": "R302",
+      "requiresLab": false,
+      "status": "SCHEDULED",
+      "note": ""
+    },
+    {
+      "id": "T4",
+      "slotId": "S3",
+      "sectionId": "SY-B",
+      "subject": "Maths",
+      "facultyId": "F_JOSHI",
+      "roomId": "R302",
+      "requiresLab": false,
+      "status": "SCHEDULED",
+      "note": ""
+    }
+  ]
+}
+
